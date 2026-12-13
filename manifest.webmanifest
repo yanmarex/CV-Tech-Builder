@@ -3,6 +3,7 @@
   "short_name": "CV Tech",
   "description": "Crea tu currículum para trabajos en tecnología",
   "lang": "es",
+  "id": "/cvtech-builder-app",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
