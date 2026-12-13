@@ -3,7 +3,6 @@
   "short_name": "CV Tech",
   "description": "Crea tu currículum para trabajos en tecnología",
   "lang": "es",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
